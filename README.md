@@ -128,7 +128,7 @@ in class.
 |       |                                                                     |                                     |                                |                                            |
 | 10/22 | [Basic SQL](./notes/2018-10-22.md)                                  | Homework 07                         | Homework 06                    | FoDS 6.1-.4                                |
 | 10/24 | [Basic SQL](./notes/2018-10-24.md)                                  |                                     |                                | FoDS 6.1-.4                                |
-| 10/26 | [Inter SQL](./notes/2018-10-26.md)[script](./notes/2018-10-26.sql)  |                                     |                                | FoDS 7.1                                   |
+| 10/26 | [Inter SQL](./notes/2018-10-26.md)[script](./notes/2018-10-26.sql)  | [Proj Pt 03](./projects/part03/)    |                                | FoDS 7.1                                   |
 |       |                                                                     |                                     |                                |                                            |
 | 10/29 | [Inter SQL](./notes/2018-10-26.sql)                                 | [Writing Pt 1](./writing/01-ideas/) | Homework 07                    | FoDS 7.2                                   |
 | 10/31 | Intermediate SQL                                                    |                                     | Writing Pt 1                   | FoDS 7.3                                   |
