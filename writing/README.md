@@ -83,9 +83,10 @@ class.
 
 ### Giving Feedback with the writing center
 
-Your group will schedule time(s) with tutors to meet in the wiring center.  The
-tutor will work with your group to give another group feedback on an early draft
-tutorial.
+Your group will schedule time(s) with tutors to meet in the wiring center.  See
+[the guide](writing-center-appointment.pdf) for how to schedule an appointment
+with the writing center.  The tutor will work with your group to give another
+group feedback on an early draft tutorial.
 
 ### Incorporating feedback
 
