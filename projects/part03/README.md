@@ -19,7 +19,7 @@ share the repository with your teammates.  You also must share your repository
 with me and our course assistant so that we can grade your work. In the upper
 right, there is usually an 'Invite users to this repo' box with a 'Send
 invitation' button. Click the button to add users (my username is
-`david_millman`, Philip's username is `TBA`). If the 'Invite
+`david_millman`, Philip's username is `Philip2907`). If the 'Invite
 users to this repo' box isn't there, you can also add users through the
 'Settings' menu on the left hand side. Click 'Settings', then 'User and Group
 access', where you can add users.
