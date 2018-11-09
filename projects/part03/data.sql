@@ -1,3 +1,8 @@
+/*
+ * Data from Jennifer Widom's database course
+ * https://lagunita.stanford.edu/courses/Engineering/db/2014_1/about
+ */
+
 /* Delete the tables if they already exist */
 drop table if exists Highschooler;
 drop table if exists Friend;
