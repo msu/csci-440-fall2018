@@ -137,5 +137,7 @@ Great!  Now, you are ready to do the rest of the questions!
     student.
 
 
+## Acknowledgements
 
-
+Parts of this project are borrowed from Jennifer Widom's
+[database course](https://lagunita.stanford.edu/courses/Engineering/db/2014_1/about)
