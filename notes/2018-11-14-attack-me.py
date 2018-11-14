@@ -75,11 +75,20 @@ def process_action(conn, action):
         add_friend(conn)
 
 
-if __name__ == '__main__':
-    if not platform.python_version().startswith('2'):
-        raise NotImplementedError("Only supports Python Version 2.X")
+def check_version():
+    py_version = platform.python_version()
+    if not py_version.startswith('2'):
+        raise NotImplementedError('\n'
+                + '####################################################\n'
+                + 'ERROR: Example only supports Python version 2.X\n'
+                + 'You are running {}\n'.format(py_version)
+                + '####################################################\n'
+                + '\n'
+        )
 
 
+def main():
+    check_version()
     conn = sqlite3.connect(DB_FILE)
 
     action = user_input()
@@ -87,3 +96,6 @@ if __name__ == '__main__':
         process_action(conn, action)
         action = user_input()
 
+
+if __name__ == '__main__':
+    main()

@@ -6,7 +6,7 @@ import sqlite3
 import string
 
 NUM_HIGHSCHOOL = 1000
-NUM_FRIEND = 10
+NUM_FRIEND = 10000
 DB_FILE = 'tmp.db'
 
 
@@ -58,14 +58,28 @@ def generate_friends(connection, num_to_create):
     for i in range(num_to_create):
         friends = random.sample(ids, 2)
         c.execute('INSERT INTO Friends VALUES (?, ?)', friends)
-    conn.commit()
+    connection.commit()
 
 
-if __name__ == '__main__':
-    if not platform.python_version().startswith('2'):
-        raise NotImplementedError("Only supports Python Version 2.X")
+def check_version():
+    py_version = platform.python_version()
+    if not py_version.startswith('2'):
+        raise NotImplementedError('\n'
+                + '####################################################\n'
+                + 'ERROR: Example only supports Python version 2.X\n'
+                + 'You are running {}\n'.format(py_version)
+                + '####################################################\n'
+                + '\n'
+        )
+
+
+def main():
+    check_version()
     conn = sqlite3.connect(DB_FILE)
     create_table(conn)
     generate_highschoolers(conn, NUM_HIGHSCHOOL)
     generate_friends(conn, NUM_FRIEND)
 
+
+if __name__ == '__main__':
+    main()
