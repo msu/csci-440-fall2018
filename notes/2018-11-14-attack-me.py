@@ -77,7 +77,7 @@ def process_action(conn, action):
 
 if __name__ == '__main__':
     if not platform.python_version().startswith('2'):
-        raise NotImplementedError("Only supports version 2")
+        raise NotImplementedError("Only supports Python Version 2.X")
 
 
     conn = sqlite3.connect(DB_FILE)

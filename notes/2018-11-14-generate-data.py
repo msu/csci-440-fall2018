@@ -63,7 +63,7 @@ def generate_friends(connection, num_to_create):
 
 if __name__ == '__main__':
     if not platform.python_version().startswith('2'):
-        raise NotImplementedError("Only supports version 2")
+        raise NotImplementedError("Only supports Python Version 2.X")
     conn = sqlite3.connect(DB_FILE)
     create_table(conn)
     generate_highschoolers(conn, NUM_HIGHSCHOOL)
