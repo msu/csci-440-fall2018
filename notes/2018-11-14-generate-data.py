@@ -73,20 +73,7 @@ def generate_pairs(connection, num_to_create, table):
     connection.commit()
 
 
-def check_version():
-    py_version = platform.python_version()
-    if not py_version.startswith('2'):
-        raise NotImplementedError('\n'
-                + '####################################################\n'
-                + 'ERROR: Example only supports Python version 2.X\n'
-                + 'You are running {}\n'.format(py_version)
-                + '####################################################\n'
-                + '\n'
-        )
-
-
 def main():
-    check_version()
     conn = sqlite3.connect(DB_FILE)
     create_table(conn)
     generate_highschoolers(conn, NUM_HIGHSCHOOL)
