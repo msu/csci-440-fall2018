@@ -5,17 +5,23 @@ import sqlite3
 
 DB_FILE = 'tmp.db'
 
-NOOP, SHOW_NAMES, SHOW_FRIENDS, ADD_FRIEND, QUIT = range(5)
+NOOP, SHOW_NAMES, SHOW_FRIENDS, ADD_FRIEND, SHOW_USER_BY_NAME, \
+        SHOW_USER_BY_ORDER, FRIEND_OR_LIKES, QUIT = range(8)
 
 
 def user_input():
     action = NOOP
-    while int(action) not in (SHOW_NAMES, SHOW_FRIENDS, ADD_FRIEND, QUIT):
+    while int(action) not in (SHOW_NAMES, SHOW_FRIENDS, ADD_FRIEND,
+            SHOW_USER_BY_NAME, SHOW_USER_BY_ORDER,
+            FRIEND_OR_LIKES, QUIT):
         print('What would you like to do?')
         print('1. Show Names')
         print('2. Show Friends')
         print('3. Add Friend')
-        print('4. Quit')
+        print('4. Show User by name')
+        print('5. Show User by order num')
+        print('6. Friends or Likes')
+        print('7. Quit')
         action = int(input('> '))
     return action
 
@@ -42,6 +48,51 @@ def show_friends(conn):
     for row in c.fetchall():
         print(row[0])
     conn.commit()
+
+def show_user_by_name(conn):
+    name = raw_input('Name? > ')
+    c = conn.cursor()
+    sql = """
+        SELECT *
+        FROM Highschoolers
+        where name = '{}'
+    """.format(name)
+    print(sql)
+    c.execute(sql)
+    conn.commit()
+    for row in c.fetchall():
+        print(row)
+
+def show_user_by_order(conn):
+    val = raw_input('Ordering Val? > ')
+    c = conn.cursor()
+    sql = """
+        SELECT *
+        FROM Highschoolers
+        where ordering = {}
+    """.format(val)
+    print(sql)
+    c.execute(sql)
+    conn.commit()
+    for row in c.fetchall():
+        print(row)
+
+
+def show_friends_or_likes(conn):
+    name = raw_input('Name? > ')
+    friend_or_likes = raw_input('friends or likes?> ')
+    c = conn.cursor()
+    sql = """
+        SELECT *
+        FROM Highschoolers as H1
+            inner join {} as K on H1.ssn = K.ssn1
+        where H1.name = '{}'
+    """.format(friend_or_likes, name)
+    print(sql)
+    c.execute(sql)
+    conn.commit()
+    for row in c.fetchall():
+        print(row)
 
 
 def add_friend(conn):
@@ -73,7 +124,12 @@ def process_action(conn, action):
         show_friends(conn)
     elif action == ADD_FRIEND:
         add_friend(conn)
-
+    elif action == SHOW_USER_BY_NAME:
+        show_user_by_name(conn)
+    elif action == SHOW_USER_BY_ORDER:
+        show_user_by_order(conn)
+    elif action == FRIEND_OR_LIKES:
+        show_friends_or_likes(conn)
 
 def check_version():
     py_version = platform.python_version()
