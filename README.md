@@ -135,38 +135,37 @@ in class.
 
 ### November
 
-| Date  | Description                                                         | Assigned                       | Due                            | Recommended Reading                        |
-|-------|---------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 11/2  | Invention session with Writing Center                               |                                |                                |                                            |
-|       |                                                                     |                                |                                |                                            |
-| 11/5  | SQL Work session                                                    |                                | Proj Pt 03                     |                                            |
-| 11/7  | [Indexing](./notes/2018-11-07.pdf)                                  |                                |                                | FoDS 17.3                                  |
-| 11/9  | Technical side of giving feedback                                   |                                | Writing Project v0             |                                            |
-|       |                                                                     |                                |                                |                                            |
-| 11/12 | NO CLASS                                                            |                                |                                |                                            |
-| 11/14 |                                                                     |                                |                                |                                            |
-| 11/16 |                                                                     |                                | Feedback on Project v0         |                                            |
-|       |                                                                     |                                |                                |                                            |
-| 11/19 |                                                                     |                                |                                |                                            |
-| 11/21 | NO CLASS                                                            |                                |                                |                                            |
-| 11/23 | NO CLASS                                                            |                                |                                |                                            |
-|       |                                                                     |                                |                                |                                            |
-| 11/26 |                                                                     |                                |                                |                                            |
-| 11/28 |                                                                     |                                |                                |                                            |
-| 11/30 |                                                                     |                                | Writing Project v1             |                                            |
+| Date  | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
+|-------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| 11/2  | Invention session with Writing Center                                             |                                |                                |                                            |
+|       |                                                                                   |                                |                                |                                            |
+| 11/5  | SQL Work session                                                                  |                                | Proj Pt 03                     |                                            |
+| 11/7  | [Indexing](./notes/2018-11-07.pdf)                                                |                                |                                | FoDS 17.3                                  |
+| 11/9  | Technical side of giving feedback                                                 |                                | Writing Project v0             |                                            |
+|       |                                                                                   |                                |                                |                                            |
+| 11/12 | NO CLASS                                                                          |                                |                                |                                            |
+| 11/14 | [Lang Integ](./notes/2018-11-14.md)[script](./notes/2018-11-14-generate-data.py)  |                                |                                |                                            |
+| 11/16 | [SQL Injection](./notes/2018-11-14-attack-me.py)                                  |                                | Feedback on Project v0         |                                            |
+|       |                                                                                   |                                |                                |                                            |
+| 11/19 |                                                                                   |                                |                                |                                            |
+| 11/21 | NO CLASS                                                                          |                                |                                |                                            |
+| 11/23 | NO CLASS                                                                          |                                |                                |                                            |
+|       |                                                                                   |                                |                                |                                            |
+| 11/26 |                                                                                   |                                |                                |                                            |
+| 11/28 |                                                                                   |                                |                                |                                            |
+| 11/30 |                                                                                   |                                | Writing Project v1             |                                            |
 
 ### December
 
 | Date  		| Description                                                         | Assigned                       | Due                            | Recommended Reading                        |
 |-------		|---------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
 | 12/3  		|                                                                     |                                |                                |                                            |
-| 12/5  		|                                                                     |                                |                                |                                            |
-| 12/7  		|                                                                     |                                |                                |                                            |
+| 12/5  		| Exam                                                                |                                |                                |                                            |
+| 12/7  		|                                                                     |                                | Tutorial Pitch (pt 1)          |                                            |
 |       		|                                                                     |                                |                                |                                            |
-| 12/11 (4-6) 	| Finals period                                                       |                                | Tutorial Pitch                 |                                            |
+| 12/11 (4-6) 	| Finals period                                                       |                                | Tutorial Pitch (pt 2)          |                                            |
 
 ## Potential Upcoming Topics:
-- Indexing
 - Transactions
 - NoSQL
 - Web Programming
