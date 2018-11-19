@@ -72,13 +72,12 @@ def show_user_by_name(conn):
 def show_user_by_order(conn):
     val = get_input('Ordering Val? > ')
     c = conn.cursor()
-    sql = """
+    sql_pattern = """
         SELECT *
         FROM Highschoolers
-        where ordering = {}
-    """.format(val)
-    print(sql)
-    c.execute(sql)
+        where ordering = ?
+    """
+    c.execute(sql_pattern, (val,))
     conn.commit()
     for row in c.fetchall():
         print(row)
