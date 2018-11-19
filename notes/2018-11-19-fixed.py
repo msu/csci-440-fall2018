@@ -47,10 +47,9 @@ def show_friends(conn):
         FROM Highschoolers as H1
             inner join Friends on H1.ssn = Friends.ssn1
             inner join Highschoolers as H2 on H2.ssn = Friends.ssn2
-        where H1.name = '{}'
-    """.format(name)
-    print(sql)
-    c.execute(sql)
+        where H1.name = ?
+    """
+    c.execute(sql, (name,))
     for row in c.fetchall():
         print(row[0])
     conn.commit()
@@ -61,10 +60,9 @@ def show_user_by_name(conn):
     sql = """
         SELECT *
         FROM Highschoolers
-        where name = '{}'
-    """.format(name)
-    print(sql)
-    c.execute(sql)
+        where name = ?
+    """
+    c.execute(sql, (name,))
     conn.commit()
     for row in c.fetchall():
         print(row)
@@ -93,10 +91,9 @@ def show_friends_or_likes(conn):
         SELECT *
         FROM Highschoolers as H1
             inner join {} as K on H1.ssn = K.ssn1
-        where H1.name = '{}'
-    """.format(friend_or_likes, name)
-    print(sql)
-    c.execute(sql)
+        where H1.name = :name
+    """.format(friend_or_likes)
+    c.execute(sql, { 'name': name })
     conn.commit()
     for row in c.fetchall():
         print(row)
