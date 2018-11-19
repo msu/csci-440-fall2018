@@ -113,11 +113,11 @@ def add_friend(conn):
     sql = """
         INSERT INTO Friends VALUES
             (
-                (SELECT ssn FROM Highschoolers WHERE name = '{}'),
-                (SELECT ssn FROM Highschoolers WHERE name = '{}')
+                (SELECT ssn FROM Highschoolers WHERE name = :n1),
+                (SELECT ssn FROM Highschoolers WHERE name = :n2)
             )
-        """.format(name1, name2)
-    c.executescript(sql)
+        """
+    c.execute(sql, {'n1': name1, 'n2': name2})
     after_count =  c.execute('SELECT count(*) from Friends').fetchone()[0]
     conn.commit()
     print("Success" if before_count != after_count else "Fail")
