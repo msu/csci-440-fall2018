@@ -86,7 +86,9 @@ def show_user_by_order(conn):
 
 def show_friends_or_likes(conn):
     name = get_input('Name? > ')
-    friend_or_likes = get_input('friends or likes?> ')
+    friend_or_likes = get_input('friends or likes?> ').lower()
+    if friend_or_likes not in {'friends', 'likes'}:
+        raise IOError('invalid option')
     c = conn.cursor()
     sql = """
         SELECT *
