@@ -123,12 +123,12 @@ in class.
 | 10/12 | [Relational Algebra](./notes/2018-10-12.pdf)                        |                                     | Homework 05                    | FoDS 8.1-8.3                               |
 |       |                                                                     |                                     |                                |                                            |
 | 10/15 | Relational Algebra Practice                                         | Homework 06                         |                                | FoDS 8.5                                   |
-| 10/17 | [SQL](./notes/2018-10-17.md)[script](./notes/2018-10-17-script.sql) |                                     |                                | FoDS 6.1-.4                                |
+| 10/17 | [SQL](./notes/2018-10-17.md) [script](./notes/2018-10-17-script.sql)|                                     |                                | FoDS 6.1-.4                                |
 | 10/19 | [Basic SQL](./notes/2018-10-19.md)                                  |                                     | Proj Pt 2                      | FoDS 6.1-.4                                |
 |       |                                                                     |                                     |                                |                                            |
 | 10/22 | [Basic SQL](./notes/2018-10-22.md)                                  | Homework 07                         | Homework 06                    | FoDS 6.1-.4                                |
 | 10/24 | [Basic SQL](./notes/2018-10-24.md)                                  |                                     |                                | FoDS 6.1-.4                                |
-| 10/26 | [Inter SQL](./notes/2018-10-26.md)[script](./notes/2018-10-26.sql)  | [Proj Pt 03](./projects/part03/)    |                                | FoDS 7.1                                   |
+| 10/26 | [Inter SQL](./notes/2018-10-26.md) [script](./notes/2018-10-26.sql) | [Proj Pt 03](./projects/part03/)    |                                | FoDS 7.1                                   |
 |       |                                                                     |                                     |                                |                                            |
 | 10/29 | [Inter SQL](./notes/2018-10-26.sql)                                 | [Writing Pt 1](./writing/01-ideas/) | Homework 07                    | FoDS 7.2                                   |
 | 10/31 | [Inter SQL](./notes/2018-10-31.sql)                                 |                                     | Writing Pt 1                   | FoDS 7.3                                   |
@@ -144,10 +144,10 @@ in class.
 | 11/9  | Technical side of giving feedback                                                 |                                | Writing Project v0             |                                            |
 |       |                                                                                   |                                |                                |                                            |
 | 11/12 | NO CLASS                                                                          |                                |                                |                                            |
-| 11/14 | [Lang Integ](./notes/2018-11-14.md)[script](./notes/2018-11-14-generate-data.py)  |                                |                                |                                            |
+| 11/14 | [Lang Integ](./notes/2018-11-14.md) [script](./notes/2018-11-14-generate-data.py) |                                |                                |                                            |
 | 11/16 | [SQL Injection](./notes/2018-11-14-attack-me.py)                                  |                                | Feedback on Project v0         |                                            |
 |       |                                                                                   |                                |                                |                                            |
-| 11/19 |                                                                                   |                                |                                |                                            |
+| 11/19 | [Combating injection](./notes/2018-11-19.md) [script](./notes/2018-11-19-fixed.py)|                                |                                |                                            |
 | 11/21 | NO CLASS                                                                          |                                |                                |                                            |
 | 11/23 | NO CLASS                                                                          |                                |                                |                                            |
 |       |                                                                                   |                                |                                |                                            |
