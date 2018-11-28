@@ -152,7 +152,7 @@ in class.
 | 11/23 | NO CLASS                                                                          |                                |                                |                                            |
 |       |                                                                                   |                                |                                |                                            |
 | 11/26 | [Triggers](./notes/2018-11-26.md) [script](./notes/2018-11-26.sql)                |                                |                                | FoDS 7.2                                   |
-| 11/28 |                                                                                   |                                |                                |                                            |
+| 11/28 | [Transactions](./notes/2018-11-28-transactions.md) [Mongo](./notes/2018-11-28-mongo.md) |                          |                                |                                            |
 | 11/30 |                                                                                   |                                | Writing Project v1             |                                            |
 
 ### December
