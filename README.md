@@ -153,13 +153,13 @@ in class.
 |       |                                                                                   |                                |                                |                                            |
 | 11/26 | [Triggers](./notes/2018-11-26.md) [script](./notes/2018-11-26.sql)                |                                |                                | FoDS 7.2                                   |
 | 11/28 | [Transactions](./notes/2018-11-28-transactions.md) [Mongo](./notes/2018-11-28-mongo.md) |                          |                                |                                            |
-| 11/30 |                                                                                   |                                | Writing Project v1             |                                            |
+| 11/30 | [Mongo pt 2](./notes/2018-11-30.md)|                                | Writing Project v1             |                                            |
 
 ### December
 
 | Date  		| Description                                                         | Assigned                       | Due                            | Recommended Reading                        |
 |-------		|---------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 12/3  		|                                                                     |                                |                                |                                            |
+| 12/3  		| [Mongo pt 3](./notes/2018-12-03..js)                                |                                |                                |                                            |
 | 12/5  		| Exam                                                                |                                |                                |                                            |
 | 12/7  		|                                                                     |                                | Tutorial Pitch (pt 1)          |                                            |
 |       		|                                                                     |                                |                                |                                            |
