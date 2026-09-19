@@ -28,7 +28,7 @@ access', where you can add users.
 
 For this part of the project submit on D2L.  There are two submission
 folders, one is for the group and the other is for the individual.
-In the group submission, supply your your team members' names, a link to
+In the group submission, supply your team members' names, a link to
 your repository, and hash value of the commit that you are submitting.  (See
 [SETUP.md](SETUP.md) if you are unsure how to get the hash of a commit.)
 
@@ -45,7 +45,7 @@ NOT using pull requests. **
 In this part of the project, we will write a lot of queries.  Some of the
 queries will modify the database, so we will want to make sure that we reload
 the database before each query.  To make life a little easier on the grader,
-please following the following conventions for each query:
+please follow the following conventions for each query:
 
 * put each query in a file named `queryXX.sql` where XX is the question number.
   The question number should have two digits, so the query for question 5 should
