@@ -147,11 +147,11 @@ made:
 
     git checkout fd550eaab023eef5deb3f00aa2265d3dbbd5c5ed
 
-To get back to the lastest, you can run:
+To get back to the latest, you can run:
 
     git checkout master
 
-For a more, check out a
+For more, check out a
 [fully featured git cheat sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet).
 The [official git documentation](http://git-scm.com/doc). And a great
 course on [Udacity](https://www.udacity.com/course/how-to-use-git-and-github--ud775).

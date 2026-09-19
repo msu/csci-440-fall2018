@@ -36,7 +36,7 @@ The MSU Writing Center to provide additional support.
 
 All work will be written in
 [markdown](https://daringfireball.net/projects/markdown/). Submission and
-collaboration will take place though [Bitbucket](https://bitbucket.org/).
+collaboration will take place through [Bitbucket](https://bitbucket.org/).
 
 ## Schedule
 
@@ -75,7 +75,7 @@ facilitate a 50-minute workshop on developing and arranging tutorial content.
 
 ### First Draft
 
-Your group will develop the first draft of your tutorial.  The daft should be
+Your group will develop the first draft of your tutorial.  The draft should be
 written in the file [02-tutorial/README.md](02-tutorial/README.md). (Please
 remove the boiler plate code that is there to get you started).  Your team
 should complete before class on 11/9.  We will go through how to submit in
@@ -83,7 +83,7 @@ class.
 
 ### Giving Feedback with the writing center
 
-Your group will schedule time(s) with tutors to meet in the wiring center.  The
+Your group will schedule time(s) with tutors to meet in the writing center.  The
 tutor will work with your group to give another group feedback on an early draft
 tutorial.
 
@@ -95,7 +95,7 @@ their presentations.
 
 ### Tutorial pitch
 
-Now that that have a tutorial that you are proud of, lets figure out how to
+Now that you have a tutorial that you are proud of, let's figure out how to
 convince others to look at it.  You have three minutes to demonstrate why the
 tutorial that you put together is something worth checking out.
 
